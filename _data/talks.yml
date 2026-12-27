@@ -1,0 +1,43 @@
+# Talks, newest first.
+- id: rest-lecture-halmstad
+  date: 2024-12-04
+  kind: { en: "Guest lecture", sv: "Gästföreläsning" }
+  title:
+    en: "Demystifying REST APIs: From HTTP History to Modern Integration"
+    sv: "REST-API:er utan mystik: från HTTP:s historia till modern integration"
+  venue:
+    en: "Halmstad University, Engineering Programme"
+    sv: "Högskolan i Halmstad, ingenjörsprogrammet"
+  summary:
+    en: "A guest lecture for third-year engineering students on how the web communicates, and why REST became the dominant standard."
+    sv: "En gästföreläsning för tredjeårsstudenter på ingenjörsprogrammet om hur webben kommunicerar och varför REST blev den dominerande standarden."
+  body:
+    en:
+      - "In this guest lecture for third-year engineering students at Halmstad University, I guide students through the evolution of web communication: from the roots of the HTTP protocol and the rise and fall of SOAP/XML to the widespread adoption of REST."
+      - "We dive deep into the principles of RESTful API design, exploring how APIs communicate over the web and why REST became the dominant standard. I cover essential topics such as authentication and authorization, HTTP verbs, resource modeling and status codes."
+      - "The session also includes live demonstrations with Swagger/OpenAPI and Postman, showing how developers interact with and document modern APIs. We finish with a discussion on GraphQL, comparing it to REST and highlighting use cases where it may be a better fit."
+    sv:
+      - "I den här gästföreläsningen för tredjeårsstudenter på Högskolan i Halmstad tar jag med studenterna genom webbkommunikationens utveckling: från HTTP-protokollets rötter och SOAP/XML:s uppgång och fall till det breda genomslaget för REST."
+      - "Vi går på djupet i principerna för REST-baserad API-design och tittar på hur API:er kommunicerar över webben och varför REST blev den dominerande standarden. Jag går igenom centrala ämnen som autentisering och auktorisering, HTTP-verb, resursmodellering och statuskoder."
+      - "Passet innehåller också livedemonstrationer med Swagger/OpenAPI och Postman som visar hur utvecklare arbetar med och dokumenterar moderna API:er. Vi avslutar med en diskussion om GraphQL, jämför det med REST och lyfter fram fall där det kan passa bättre."
+- id: ai-office-integration
+  date: 2024-02-22
+  kind: { en: "Lunch & Learn talk", sv: "Lunch & Learn-föredrag" }
+  title:
+    en: "Integrating AI into Your Everyday Office Workflow"
+    sv: "AI i det dagliga kontorsarbetet"
+  venue:
+    en: "Quicksearch internal talk series, Halmstad"
+    sv: "Quicksearchs interna föredragsserie, Halmstad"
+  summary:
+    en: "How everyday knowledge workers, not only developers, can get more done by bringing AI tools into their regular workflows."
+    sv: "Hur alla kunskapsarbetare, inte bara utvecklare, kan få mer gjort genom att ta in AI-verktyg i sina vanliga arbetsflöden."
+  body:
+    en:
+      - "This talk focuses on how everyday knowledge workers, not only developers, can boost productivity by integrating AI tools into their regular workflows."
+      - "We explore real-world use cases ranging from cleaning and formatting Excel spreadsheets to using AI as a thought partner for sparking creativity or overcoming writer's block. I share strategies for writing quickly and messily, then using AI to iterate into clear, professional output."
+      - "From grammar checking and summarisation to generating outlines and simplifying documentation, I present AI as a patient, judgment-free colleague who helps you think better, work faster and polish smarter."
+    sv:
+      - "Föredraget handlar om hur alla kunskapsarbetare, inte bara utvecklare, kan bli mer produktiva genom att ta in AI-verktyg i sina vanliga arbetsflöden."
+      - "Vi tittar på verkliga användningsfall, från att städa och formatera Excelark till att använda AI som bollplank för att väcka kreativiteten eller ta sig förbi skrivkramp. Jag delar med mig av strategier för att skriva snabbt och rörigt och sedan låta AI hjälpa till att arbeta fram en tydlig, professionell text."
+      - "Från grammatikkontroll och sammanfattningar till dispositioner och enklare dokumentation: jag presenterar AI som en tålmodig kollega som aldrig dömer och som hjälper dig att tänka bättre, arbeta snabbare och putsa smartare."

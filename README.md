@@ -1,76 +1,62 @@
-# Andreasostlin.com
-**My portfolio website.**
+# andreasostlin.com
 
-# Getting Started
+Personal site for Andreas Östlin, in English and Swedish. Built with Jekyll and
+hosted on GitHub Pages: push to `main` and GitHub builds and publishes it. No
+build step, Actions workflow or extra plugins are needed.
+
+## Where things live
+
+| What | Where |
+| --- | --- |
+| Contact details and profile links | `_data/profile.yml` |
+| CV | `_data/cv.yml` |
+| Projects | `_data/projects.yml` |
+| Books | `_data/books.yml` |
+| Talks and publications | `_data/talks.yml`, `_data/publications.yml` |
+| Menu labels, headings, buttons | `_data/i18n.yml` |
+| Blog posts | `_posts/en/` and `_posts/sv/` |
+| Page titles and addresses | `pages/en/` and `pages/sv/` |
+| Design | `assets/css/main.css` (colours and fonts are at the top) |
+
+Almost every text in `_data/` has an `en:` and an `sv:` version side by side.
+
+## Languages
+
+English pages live at `/…` and Swedish pages at `/sv/…` with the same path, so
+the EN/SV switch in the header always leads to the same page in the other
+language. The choice is remembered in the browser; first-time visitors with a
+Swedish browser start on the Swedish version.
+
+## Writing a blog post
+
+Add a file named `YYYY-MM-DD-my-slug.md` to `_posts/en/`:
+
+```markdown
+---
+title: "My title"
+date: 2026-01-31
+tags: [AI, Writing]
+summary: "One sentence shown in the post lists."
+description: "One sentence for search engines and link previews."
+---
+
+Text in Markdown.
+```
+
+For the Swedish version, add a file with the **same file name** to `_posts/sv/`.
+A post that exists in only one language still works, but the language switch on
+it will lead to a 404, so it is best to publish both.
 
 ## Running locally
 
-When you are initially working on your website, it is very useful to be able to preview the changes locally before pushing them to GitHub. To work locally you will need to:
-
-## Setting up and running the project on Windows with Visual Studio Code
-
-Follow these steps to get the project running locally on your Windows machine using VS Code:
-
-### 1. Clone the repository
-
-```bash
-git clone <repository_url>
-cd <repository_name>
-```
-
-### 2. Install Ruby and Node.js
-
-- **Ruby**: Install the latest Ruby installer for Windows from [RubyInstaller](https://rubyinstaller.org/). During the installation, ensure you select the option "Add Ruby executables to your PATH."
-
-- **Node.js**: Install the latest LTS version from [Node.js official website](https://nodejs.org/en/). Ensure that Node.js is available in your terminal by running:
-
-```bash
-node -v
-```
-
-### 3. Install Bundler
-
-Open a new terminal in VS Code and run:
-
-```bash
-gem install bundler
-```
-
-### 4. Install Ruby dependencies
-
-Run this command in your terminal inside the project's root directory:
-
 ```bash
 bundle install
+bundle exec jekyll serve
 ```
 
-If you encounter errors, delete the file `Gemfile.lock` and try again.
+Then open http://localhost:4000.
 
-If you receive permission-related errors, configure bundler to install dependencies locally:
+## Credits
 
-```bash
-bundle config set --local path 'vendor/bundle'
-bundle install
-```
-
-If successful, you should see a new folder named `vendor`. Open `.gitignore` and add the following line to ensure this folder isn't tracked:
-
-```
-vendor/
-```
-
-### 5. Run the Jekyll server
-
-Start the server by executing:
-
-```bash
-bundle exec jekyll serve -l -H localhost
-```
-
-```
-
-Your site will now be accessible at [http://localhost:4000](http://localhost:4000). Jekyll will automatically rebuild and refresh the page whenever you make changes.
-
-You should now be able to view and edit the project locally with Visual Studio Code.
-```
-**Forked from Academic Pages on GitHub Pages.**
+Fonts: Schibsted Grotesk and Literata, both under the SIL Open Font License and
+served from `assets/fonts/` (no requests to third parties).

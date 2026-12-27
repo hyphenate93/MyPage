@@ -1,0 +1,11 @@
+# Header navigation. "url" is the English address; the Swedish one is the same with /sv in front.
+- key: projects
+  url: /portfolio/
+- key: books
+  url: /books/
+- key: blog
+  url: /blog/
+- key: talks
+  url: /talks/
+- key: cv
+  url: /cv/

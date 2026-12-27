@@ -1,0 +1,83 @@
+{%- include setup.html -%}
+{%- assign profile = site.data.profile -%}
+{%- assign cv = site.data.cv -%}
+<header class="page-head wrap cv-head">
+  <div>
+    <h1>Andreas Östlin</h1>
+    <p class="lead">{{ t.cv.role }} · {{ profile.location[lang] }}</p>
+    <ul class="cv-contact">
+      <li><a href="mailto:{{ profile.email }}">{{ profile.email }}</a></li>
+      {%- if profile.phone and profile.phone != "" %}<li><a href="tel:{{ profile.phone | remove: ' ' | remove: '-' }}">{{ profile.phone }}</a></li>{% endif %}
+      <li><a href="{{ site.url }}{{ prefix }}/">andreasostlin.com</a></li>
+      {%- for link in profile.links limit: 2 %}
+      <li><a href="{{ link.url }}">{{ link.name }}</a></li>
+      {%- endfor %}
+    </ul>
+  </div>
+  <button class="btn btn--ghost no-print" type="button" id="print-cv">{% include icon.html name="print" %}{{ t.cv.print }}</button>
+</header>
+<div class="wrap cv">
+  <section aria-labelledby="cv-exp">
+    <h2 id="cv-exp" class="section__title">{{ t.cv.experience }}</h2>
+    <ul class="rows">
+      {%- for job in cv.experience %}
+      <li class="row">
+        <p class="row__meta">{{ job.years }}{% if job.ongoing %}{{ t.cv.present }}{% endif %}{% if job.note %}<br>{{ job.note[lang] }}{% endif %}</p>
+        <div class="row__body">
+          <h3>{{ job.title[lang] }}</h3>
+          <p class="row__venue">{% include t.html v=job.org %}{% if job.place %}, {{ job.place }}{% endif %}</p>
+          {%- if job.summary %}<p>{{ job.summary[lang] }}</p>{% endif %}
+          <ul class="list">
+            {%- for point in job.points %}<li>{{ point[lang] }}</li>{% endfor -%}
+          </ul>
+        </div>
+      </li>
+      {%- endfor %}
+    </ul>
+  </section>
+  <section aria-labelledby="cv-edu">
+    <h2 id="cv-edu" class="section__title">{{ t.cv.education }}</h2>
+    <ul class="rows">
+      {%- for item in cv.education %}
+      <li class="row">
+        <p class="row__meta">{{ item.years }}</p>
+        <div class="row__body">
+          <h3>{{ item.title[lang] }}</h3>
+          <p class="row__venue">{{ item.org[lang] }}</p>
+          {%- if item.text %}<p>{{ item.text[lang] }}</p>{% endif %}
+        </div>
+      </li>
+      {%- endfor %}
+    </ul>
+  </section>
+  <section aria-labelledby="cv-skills">
+    <h2 id="cv-skills" class="section__title">{{ t.cv.skills }}</h2>
+    <ul class="rows">
+      {%- for group in cv.skills %}
+      <li class="row">
+        <p class="row__meta">{{ group.label[lang] }}</p>
+        <div class="row__body">
+          <ul class="tags tags--large">{% for item in group.items %}<li>{% include t.html v=item %}</li>{% endfor %}</ul>
+        </div>
+      </li>
+      {%- endfor %}
+    </ul>
+  </section>
+  <section aria-labelledby="cv-more">
+    <h2 id="cv-more" class="section__title">{{ t.cv.more }}</h2>
+    <ul class="rows">
+      <li class="row">
+        <p class="row__meta"></p>
+        <div class="row__body">
+          <ul class="list">
+            {%- for item in cv.more %}<li>{{ item[lang] }}</li>{% endfor -%}
+          </ul>
+        </div>
+      </li>
+      <li class="row">
+        <p class="row__meta">{{ t.cv.references }}</p>
+        <div class="row__body"><p>{{ t.cv.references_text }}</p></div>
+      </li>
+    </ul>
+  </section>
+</div>

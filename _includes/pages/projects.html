@@ -1,0 +1,46 @@
+{%- include setup.html -%}
+{% include page-head.html lead=t.projects.lead %}
+<div class="wrap projects">
+  {%- for project in site.data.projects %}
+  <article class="project" id="{{ project.id }}">
+    <div class="project__meta">
+      <p class="eyebrow">{{ project.kind[lang] }}{% if project.period %} · {% include t.html v=project.period %}{% endif %}</p>
+      {%- if project.image %}
+      <img class="project__image" src="{{ project.image }}" alt="{{ project.image_alt[lang] }}" width="640" height="640" loading="lazy">
+      {%- endif %}
+    </div>
+    <div class="project__body">
+      <h2>{{ project.title[lang] }}</h2>
+      <p class="project__summary">{{ project.summary[lang] }}</p>
+      <p>{{ project.body[lang] }}</p>
+      {%- if project.points %}
+      <ul class="list">
+        {%- for point in project.points %}<li>{{ point[lang] }}</li>{% endfor -%}
+      </ul>
+      {%- endif %}
+      {%- if project.sites %}
+      <ul class="sites">
+        {%- for site_item in project.sites %}
+        <li>
+          <a href="{{ site_item.url }}" target="_blank" rel="noopener">{% include t.html v=site_item.name %}{% include icon.html name="external" %}</a>
+          <p>{{ site_item.text[lang] }}</p>
+        </li>
+        {%- endfor %}
+      </ul>
+      {%- endif %}
+      {%- if project.roadmap %}
+      <h3 class="label">{{ t.projects.roadmap }}</h3>
+      <ul class="list">
+        {%- for item in project.roadmap %}<li>{{ item[lang] }}</li>{% endfor -%}
+      </ul>
+      {%- endif %}
+      {%- if project.note %}<p class="note">{{ project.note[lang] }}</p>{% endif %}
+      <h3 class="label">{{ t.projects.stack }}</h3>
+      <ul class="tags">{% for tag in project.tags %}<li>{{ tag }}</li>{% endfor %}</ul>
+      {%- for link in project.links %}
+      <a class="btn btn--ghost" href="{{ link.url }}" target="_blank" rel="noopener">{% include icon.html name="github" %}{{ link.label[lang] }}</a>
+      {%- endfor %}
+    </div>
+  </article>
+  {%- endfor %}
+</div>

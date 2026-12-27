@@ -1,0 +1,42 @@
+---
+layout: default
+---
+{%- assign lang = page.lang -%}
+{%- assign t = site.data.i18n[lang] -%}
+{%- if lang == "sv" %}{% assign prefix = "/sv" %}{% else %}{% assign prefix = "" %}{% endif -%}
+{%- assign words = content | strip_html | number_of_words -%}
+{%- assign minutes = words | divided_by: 200 | at_least: 1 -%}
+<article class="post wrap wrap--narrow">
+  <header class="post__header">
+    <a class="back" href="{{ prefix }}/blog/">{% include icon.html name="arrow" %}{{ t.blog.back }}</a>
+    <h1>{{ page.title }}</h1>
+    <p class="meta">
+      <time datetime="{{ page.date | date_to_xmlschema }}">{% include date.html date=page.date %}</time>
+      <span aria-hidden="true">·</span> {{ minutes }} {{ t.blog.min_read }}
+    </p>
+  </header>
+  <div class="prose">
+    {{ content }}
+  </div>
+  {%- if page.tags.size > 0 %}
+  <ul class="tags">
+    {%- for tag in page.tags %}<li>{{ tag }}</li>{% endfor -%}
+  </ul>
+  {%- endif %}
+  {%- assign posts = site.posts | where: "lang", lang -%}
+  {%- for p in posts -%}
+    {%- if p.url == page.url -%}
+      {%- assign i = forloop.index0 -%}
+    {%- endif -%}
+  {%- endfor -%}
+  {%- assign newer_i = i | minus: 1 -%}
+  {%- assign older_i = i | plus: 1 -%}
+  <nav class="post__nav" aria-label="{{ t.blog.title }}">
+    {%- if older_i < posts.size %}{% assign older = posts[older_i] %}
+    <a class="post__nav-link" href="{{ older.url }}"><span>{{ t.blog.older }}</span>{{ older.title }}</a>
+    {%- else %}<span></span>{% endif %}
+    {%- if i > 0 %}{% assign newer = posts[newer_i] %}
+    <a class="post__nav-link post__nav-link--next" href="{{ newer.url }}"><span>{{ t.blog.newer }}</span>{{ newer.title }}</a>
+    {%- endif %}
+  </nav>
+</article>

@@ -1,0 +1,33 @@
+# Academic writing, newest first.
+- id: thesis
+  year: 2021
+  kind: { en: "Bachelor's thesis", sv: "Examensarbete" }
+  title: "Application for Automated Pressure Measurement"
+  venue: { en: "Halmstad University", sv: "Högskolan i Halmstad" }
+  authors: "Andreas Östlin & Niklas Andersson"
+  body:
+    en:
+      - "A collaborative project between Halmstad University, Conmore Engineering and a client in the construction industry. The goal was to automate the testing and documentation of pressurised pipe installations, a task traditionally done by hand with a manometer over long periods."
+      - "The system we delivered measures pressure in real time through both a physical monitor and a web-based API, stores historical measurement sessions for retrieval and compliance, and lays the groundwork for automated safety checks and real-time alerts."
+    sv:
+      - "Ett samarbetsprojekt mellan Högskolan i Halmstad, Conmore Engineering och en kund i byggbranschen. Målet var att automatisera provtryckning och dokumentation av trycksatta rörinstallationer, något som traditionellt görs för hand med manometer under lång tid."
+      - "Systemet vi levererade mäter trycket i realtid via både en fysisk display och ett webbaserat API, sparar tidigare mätningar så att de går att ta fram och redovisa, och lägger grunden för automatiska säkerhetskontroller och larm i realtid."
+  keywords:
+    en: "Pressurised pipes, automation, real-time monitoring, IoT, embedded systems"
+    sv: "Trycksatta rör, automation, realtidsövervakning, IoT, inbyggda system"
+  citation: 'Östlin, A. & Andersson, N. (2021). Application for Automated Pressure Measurement. Bachelor thesis, Halmstad University. urn:nbn:se:hh:diva-44809'
+  pdf: "https://www.diva-portal.org/smash/get/diva2:1568682/FULLTEXT02.pdf"
+  diva: "https://www.diva-portal.org/smash/record.jsf?pid=diva2:1568682"
+- id: myoelectric
+  year: 2019
+  kind: { en: "Course report", sv: "Kursrapport" }
+  title: "Myoelectric Prosthetics: An Ethical, Economic, and Environmental Perspective"
+  venue:
+    en: "Perspectives on Computer Technology, Halmstad University"
+    sv: "Perspectives on Computer Technology, Högskolan i Halmstad"
+  body:
+    en:
+      - "A report on myoelectric prosthetics, advanced robotic limbs designed mainly for upper-body amputees. It weighs their capabilities against a price of $30,000 to $100,000, the rise of low-cost 3D-printed alternatives, and the ethical and environmental questions that follow."
+    sv:
+      - "En rapport om myoelektriska proteser, avancerade robotproteser som främst är avsedda för personer med amputationer i överkroppen. Rapporten väger deras förmåga mot en prislapp på 30 000 till 100 000 dollar, framväxten av billiga 3D-utskrivna alternativ och de etiska och miljömässiga frågor som följer."
+  page: /publications/myoelectric-prosthetics/

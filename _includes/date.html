@@ -1,0 +1,8 @@
+{%- comment -%}Formats a date for the current page language, e.g. "6 January 2025" / "6 januari 2025".{%- endcomment -%}
+{%- assign m = include.date | date: "%-m" | minus: 1 -%}
+{%- if page.lang == "sv" -%}
+{%- assign months = "januari,februari,mars,april,maj,juni,juli,augusti,september,oktober,november,december" | split: "," -%}
+{%- else -%}
+{%- assign months = "January,February,March,April,May,June,July,August,September,October,November,December" | split: "," -%}
+{%- endif -%}
+{{ include.date | date: "%-d" }} {{ months[m] }} {{ include.date | date: "%Y" }}

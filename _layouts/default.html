@@ -1,31 +1,108 @@
 ---
-layout: compress
+layout: null
 ---
-
-{% include base_path %}
-
-<!doctype html>
-<html lang="{{ site.locale | slice: 0,2 }}" class="no-js"{% if site.site_theme == "dark" %} data-theme="dark"{% endif %}>
-  <head>
-    {% include head.html %}
-    {% include head/custom.html %}
-  </head>
-
-  <body>
-
-    {% include browser-upgrade.html %}
-    {% include masthead.html %}
-
-    {{ content }}
-
-    <div class="page__footer">
-      <footer>
-        {% include footer/custom.html %}
-        {% include footer.html %}
-      </footer>
+{%- assign lang = page.lang | default: "en" -%}
+{%- assign t = site.data.i18n[lang] -%}
+{%- if lang == "sv" -%}
+  {%- assign prefix = "/sv" -%}
+  {%- assign alt_lang = "en" -%}
+  {%- assign en_url = page.url | remove_first: "/sv" -%}
+  {%- assign sv_url = page.url -%}
+{%- else -%}
+  {%- assign prefix = "" -%}
+  {%- assign alt_lang = "sv" -%}
+  {%- assign en_url = page.url -%}
+  {%- assign sv_url = page.url | prepend: "/sv" -%}
+{%- endif -%}
+{%- if page.single_language -%}{%- assign en_url = page.url -%}{%- assign sv_url = "/sv/" -%}{%- endif -%}
+<!DOCTYPE html>
+<html lang="{{ lang }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script>
+    (function () {
+      try {
+        var theme = localStorage.getItem("theme");
+        if (theme === "light" || theme === "dark") document.documentElement.setAttribute("data-theme", theme);
+        {% unless page.single_language or page.status == 404 -%}
+        var saved = localStorage.getItem("lang");
+        var here = "{{ lang }}";
+        var wanted = saved || ((navigator.language || "").toLowerCase().indexOf("sv") === 0 ? "sv" : "en");
+        var internal = document.referrer.indexOf(location.origin) === 0;
+        if (wanted !== here && !internal) location.replace(here === "en" ? "{{ sv_url }}" : "{{ en_url }}");
+        {%- endunless %}
+      } catch (e) {}
+    })();
+  </script>
+  {% seo %}
+  {% unless page.single_language or page.status == 404 -%}
+  <link rel="alternate" hreflang="en" href="{{ en_url | absolute_url }}">
+  <link rel="alternate" hreflang="sv" href="{{ sv_url | absolute_url }}">
+  <link rel="alternate" hreflang="x-default" href="{{ en_url | absolute_url }}">
+  {%- endunless %}
+  {% feed_meta %}
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="/favicon.ico" sizes="32x32">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <meta name="theme-color" content="#eef1f0" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0f1317" media="(prefers-color-scheme: dark)">
+  <link rel="preload" href="/assets/fonts/schibsted-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/literata.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}?v={{ site.time | date: '%s' }}">
+</head>
+<body class="page-{{ page.ref | default: 'generic' }}">
+  <a class="skip" href="#main">{{ t.skip }}</a>
+  <header class="site-header">
+    <div class="wrap site-header__inner">
+      <a class="brand" href="{{ prefix }}/" aria-label="{{ site.title }}, {{ t.nav.home }}">
+        <span class="brand__mark" aria-hidden="true">AÖ</span>
+        <span class="brand__name">Andreas Östlin</span>
+      </a>
+      <nav class="site-nav" id="site-nav" aria-label="{{ t.menu }}">
+        <ul class="site-nav__list">
+          {%- for item in site.data.nav %}
+          {%- assign href = item.url | prepend: prefix %}
+          <li><a href="{{ href }}"{% if page.url contains href %} aria-current="page"{% endif %}>{{ t.nav[item.key] }}</a></li>
+          {%- endfor %}
+        </ul>
+      </nav>
+      <div class="site-tools">
+        <div class="lang" role="group" aria-label="{{ t.lang_switch }}">
+          <a href="{{ en_url }}" lang="en" hreflang="en" data-lang="en"{% if lang == "en" %} aria-current="true"{% endif %} title="English">EN</a>
+          <a href="{{ sv_url }}" lang="sv" hreflang="sv" data-lang="sv"{% if lang == "sv" %} aria-current="true"{% endif %} title="Svenska">SV</a>
+        </div>
+        <button class="theme-toggle" type="button" id="theme-toggle" aria-label="{{ t.theme_toggle }}" title="{{ t.theme_toggle }}">
+          {% include icon.html name="sun" %}{% include icon.html name="moon" %}
+        </button>
+      </div>
+      <button class="nav-toggle" type="button" id="nav-toggle" aria-expanded="false" aria-controls="site-nav">
+        <span class="nav-toggle__bars" aria-hidden="true"></span>
+        <span class="sr-only">{{ t.menu }}</span>
+      </button>
     </div>
+  </header>
 
-    {% include scripts.html %}
+  <main id="main">
+    {{ content }}
+  </main>
 
-  </body>
+  <footer class="site-footer" id="contact">
+    <div class="wrap site-footer__inner">
+      <div class="site-footer__cta">
+        <h2>{{ t.contact.title }}</h2>
+        <p>{{ t.contact.text }}</p>
+        <a class="site-footer__mail" href="mailto:{{ site.data.profile.email }}">{{ site.data.profile.email }}</a>
+      </div>
+      <ul class="site-footer__links">
+        {%- for link in site.data.profile.links %}
+        <li><a href="{{ link.url }}" rel="me noopener">{% include icon.html name=link.icon %}<span>{{ link.name }}</span></a></li>
+        {%- endfor %}
+        <li><a href="{{ '/feed.xml' | relative_url }}"><span>{{ t.blog.feed }}</span></a></li>
+      </ul>
+      <p class="site-footer__meta">© {{ site.time | date: "%Y" }} Andreas Östlin · {{ site.data.profile.location[lang] }} · {{ t.footer.built }}</p>
+    </div>
+  </footer>
+  <script src="{{ '/assets/js/site.js' | relative_url }}" defer></script>
+</body>
 </html>
