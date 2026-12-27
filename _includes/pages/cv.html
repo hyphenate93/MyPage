@@ -25,7 +25,7 @@
         <p class="row__meta">{{ job.years }}{% if job.ongoing %}{{ t.cv.present }}{% endif %}{% if job.note %}<br>{{ job.note[lang] }}{% endif %}</p>
         <div class="row__body">
           <h3>{{ job.title[lang] }}</h3>
-          <p class="row__venue">{{ job.org }}{% if job.place %}, {{ job.place }}{% endif %}</p>
+          <p class="row__venue">{% include t.html v=job.org %}{% if job.place %}, {{ job.place }}{% endif %}</p>
           {%- if job.summary %}<p>{{ job.summary[lang] }}</p>{% endif %}
           <ul class="list">
             {%- for point in job.points %}<li>{{ point[lang] }}</li>{% endfor -%}

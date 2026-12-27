@@ -1,28 +1,30 @@
 # Projects, in the order they are shown. "featured: true" puts a project on the start page.
-- id: quicksearch
+- id: kvara
   featured: true
   kind: { en: "Work", sv: "Arbete" }
   period: "2021–"
-  title: { en: "Quicksearch, system developer", sv: "Quicksearch, systemutvecklare" }
+  title: { en: "Kvara, Tech Lead Operations", sv: "Kvara, Tech Lead Operations" }
   summary:
-    en: "Managing and maintaining six enterprise codebases across .NET, AngularJS and Node.js with Vue and Vite."
-    sv: "Förvaltar och vidareutvecklar sex stora kodbaser i .NET, AngularJS och Node.js med Vue och Vite."
+    en: "Leading the technical and operational work in support, delivery and system maintenance, across around 80 codebases."
+    sv: "Leder det tekniska och operativa arbetet inom support, leverans och systemunderhåll, över omkring 80 kodbaser."
   body:
-    en: "As a system developer at Quicksearch – Feedback Solutions I am responsible for six large-scale systems: legacy .NET Framework apps with Razor views, AngularJS-based report builders, and modern Node.js, GraphQL and Vue/Vite applications."
-    sv: "Som systemutvecklare på Quicksearch – Feedback Solutions ansvarar jag för sex storskaliga system: äldre .NET Framework-applikationer med Razor-vyer, rapportbyggare i AngularJS och moderna applikationer i Node.js, GraphQL och Vue/Vite."
+    en: "I joined Kvara (then Quicksearch) as a system developer in 2021 and am now Tech Lead for Operations. A central part of the job is making sure our existing products keep working, keep evolving and stay maintainable over time, from classic ASP and Web Forms to modern .NET solutions, GraphQL and mobile apps in Flutter."
+    sv: "Jag började på Kvara (då Quicksearch) som systemutvecklare 2021 och är i dag Tech Lead för Operations. En central del av arbetet är att säkerställa att våra befintliga produkter fortsätter att fungera, utvecklas och vara förvaltningsbara över tid, från klassisk ASP och Web Forms till moderna .NET-lösningar, GraphQL och mobilapplikationer i Flutter."
   points:
-    - en: "Leading development and onboarding for new developers and interns"
-      sv: "Leder utveckling och introduktion av nya utvecklare och praktikanter"
-    - en: "Managing Azure DevOps pipelines"
-      sv: "Ansvarar för pipelines i Azure DevOps"
-    - en: "Hosting lunch-and-learn sessions on API design, DevOps and AI tooling"
-      sv: "Håller lunch-and-learn-pass om API-design, DevOps och AI-verktyg"
-    - en: "Coordinating long-running background services and data pipelines"
-      sv: "Samordnar långkörande bakgrundstjänster och dataflöden"
+    - en: "Maintenance, modernisation and automation of around 80 unique codebases"
+      sv: "Underhåll, modernisering och automatisering av omkring 80 unika kodbaser"
+    - en: "Requirement specifications and delivery planning together with customers"
+      sv: "Kravspecifikationer och leveransplanering tillsammans med kunder"
+    - en: "Leading the team's work from need to finished solution"
+      sv: "Leder teamets arbete från behov till färdig lösning"
+    - en: "Physical products, from component selection and suppliers to stock-keeping and delivery"
+      sv: "Fysiska produkter, från komponentval och leverantörer till lagerhållning och leverans"
+    - en: "Skills development, resource planning and long-term planning with the management team"
+      sv: "Kompetensutveckling, resursplanering och långsiktig planering med ledningsgruppen"
   note:
     en: "Code from this work can't be shared publicly."
     sv: "Kod från det här arbetet kan inte delas offentligt."
-  tags: [".NET", "AngularJS", "Node.js", "GraphQL", "Vue", "Azure DevOps"]
+  tags: [".NET", "Classic ASP", "Web Forms", "GraphQL", "Flutter"]
 
 - id: dine
   featured: true

@@ -1,30 +1,48 @@
 # CV content. Every text has an English (en) and a Swedish (sv) version.
 experience:
-  - years: "2021–"
+  - years: "2026–"
     ongoing: true
+    title: { en: "Tech Lead Operations", sv: "Tech Lead Operations" }
+    org: "Kvara"
+    place: "Halmstad"
+    summary:
+      en: "Responsible for the technical and operational work in support, delivery and system maintenance, in close collaboration with the management team."
+      sv: "Ansvarar för det tekniska och operativa arbetet inom support, leverans och systemunderhåll, i nära samarbete med ledningsgruppen."
+    points:
+      - en: "Technical link between customers and the business: write requirement specifications with customers, plan deliveries and lead the team's work from need to finished solution."
+        sv: "Teknisk länk mellan kunder och verksamhet: tar fram kravspecifikationer tillsammans med kunder, planerar leveranser och leder teamets arbete från behov till färdig lösning."
+      - en: "Responsible for the maintenance, modernisation and automation of around 80 unique codebases, from classic ASP and Web Forms to modern .NET solutions, GraphQL and mobile apps in Flutter."
+        sv: "Ansvarar för underhåll, modernisering och automatisering av omkring 80 unika kodbaser, från klassisk ASP och Web Forms till moderna .NET-lösningar, GraphQL och mobilapplikationer i Flutter."
+      - en: "Technical decisions, customer dialogue, skills development, resource planning and long-term planning."
+        sv: "Tekniska vägval, kunddialog, kompetensutveckling, resursplanering och långsiktig planering."
+      - en: "Responsible for the physical products, from component selection and supplier contacts to purchasing, stock-keeping and delivery."
+        sv: "Ansvarar för de fysiska produkterna, från komponentval och leverantörskontakter till inköp, lagerhållning och leverans."
+      - en: "Guest lecture and supervise students in software development."
+        sv: "Gästföreläser och handleder studenter inom systemutveckling."
+  - years: "2021–2026"
     title: { en: "System Developer", sv: "Systemutvecklare" }
-    org: "Quicksearch"
+    org: { en: "Quicksearch (now Kvara)", sv: "Quicksearch (numera Kvara)" }
     place: "Halmstad"
     summary:
       en: "Full-stack developer working across multiple systems and technology stacks."
       sv: "Fullstackutvecklare med ansvar över flera system och teknikstackar."
     points:
-      - en: "Develop and maintain .NET MVC applications with C#, SQL Server, JavaScript and HTML/CSS."
-        sv: "Utvecklar och förvaltar .NET MVC-applikationer med C#, SQL Server, JavaScript och HTML/CSS."
-      - en: "Design scalable database architectures and RESTful APIs."
-        sv: "Designar skalbara databasarkitekturer och REST-API:er."
+      - en: "Developed and maintained .NET MVC applications with C#, SQL Server, JavaScript and HTML/CSS."
+        sv: "Utvecklade och förvaltade .NET MVC-applikationer med C#, SQL Server, JavaScript och HTML/CSS."
+      - en: "Designed scalable database architectures and RESTful APIs."
+        sv: "Designade skalbara databasarkitekturer och REST-API:er."
       - en: "Contributed to modernising the codebase with Node.js, GraphQL and Vue with Vite."
-        sv: "Har bidragit till att modernisera kodbasen med Node.js, GraphQL och Vue med Vite."
-      - en: "Set up and maintain CI/CD pipelines in Azure DevOps."
-        sv: "Har satt upp och underhåller CI/CD-pipelines i Azure DevOps."
-      - en: "Onboard new developers and supervise interns."
-        sv: "Introducerar nya utvecklare och handleder praktikanter."
-      - en: "Lead internal Lunch & Learn sessions on topics like API design and bringing AI tools into everyday workflows."
-        sv: "Håller interna Lunch & Learn-pass om bland annat API-design och hur AI-verktyg kan användas i det dagliga arbetet."
+        sv: "Bidrog till att modernisera kodbasen med Node.js, GraphQL och Vue med Vite."
+      - en: "Set up and maintained CI/CD pipelines in Azure DevOps."
+        sv: "Satte upp och underhöll CI/CD-pipelines i Azure DevOps."
+      - en: "Onboarded new developers and supervised interns."
+        sv: "Introducerade nya utvecklare och handledde praktikanter."
+      - en: "Led internal Lunch & Learn sessions on topics like API design and bringing AI tools into everyday workflows."
+        sv: "Höll interna Lunch & Learn-pass om bland annat API-design och hur AI-verktyg kan användas i det dagliga arbetet."
       - en: "Regular guest lecturer at Halmstad University, teaching REST APIs to third-year engineering students."
-        sv: "Återkommande gästföreläsare på Högskolan i Halmstad, där jag undervisar tredjeårsstudenter på ingenjörsprogrammet i REST-API:er."
+        sv: "Återkommande gästföreläsare på Högskolan i Halmstad, med undervisning i REST-API:er för tredjeårsstudenter på ingenjörsprogrammet."
       - en: "Daily use of YouTrack for agile task and sprint management."
-        sv: "Använder YouTrack dagligen för agil ärende- och sprinthantering."
+        sv: "Använde YouTrack dagligen för agil ärende- och sprinthantering."
   - years: "2020–2021"
     title: { en: "Bachelor's Thesis / Consultant", sv: "Examensarbete / konsult" }
     org: "Conmore"

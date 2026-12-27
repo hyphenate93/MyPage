@@ -8,8 +8,16 @@ en:
   lang_switch: "Language"
   home:
     intro:
-      - "I'm a full-stack developer based in Halmstad, Sweden, working mainly with .NET, Node.js and modern front-end frameworks like Vue. I specialise in making complex tech feel simple, whether through clean, maintainable code, mentoring new developers, or giving talks that demystify intimidating topics."
-      - "Before tech, I trained and worked as a professional chef, and that same blend of creativity and discipline now fuels everything I build. When I'm not coding, you'll find me writing fantasy fiction, running long distances to clear my head, or out in nature with my wife, our daughter and our dog."
+      - "My career started in a restaurant kitchen. That's where I learned to lead people, prioritise under pressure and get a team working together towards a shared goal. After six years as a chef, several of them as sous chef, I changed direction and followed my curiosity about technology and problem-solving."
+      - "Today I have, in many ways, come back to leadership, only in a completely different setting."
+      - "As Tech Lead for Operations at Kvara I am responsible for the technical and operational work in support, delivery and system maintenance. My role spans everything from technical decisions and customer dialogue to skills development, resource planning and long-term planning, in close collaboration with the management team."
+    about_title: "About me"
+    about:
+      - "I act as a technical link between our customers and the business. Together with customers I write requirement specifications, plan deliveries and lead the team's work from need to finished solution. The responsibility also covers our physical products, from component selection and supplier contacts to purchasing, stock-keeping and delivery."
+      - "A central part of my work is making sure our existing products keep working, keep evolving and stay maintainable over time. That means responsibility for the maintenance, modernisation and automation of around 80 unique codebases, from classic ASP and Web Forms to modern .NET solutions, GraphQL and mobile apps in Flutter."
+      - "I am at my best where people, technology and business meet. Creating structure in complex environments, developing people and giving the team the right conditions to succeed are things I value highly. I still enjoy writing code, and I gladly share what I know by guest lecturing and supervising students in software development."
+      - "With a degree in computer science and engineering from Halmstad University, and experience from restaurant kitchens as well as the process industry at Essity, I have picked up several perspectives on leadership, problem-solving and collaboration."
+      - "In my spare time I play with my daughter, run long distances, hike in the woods with my dog and write fantasy stories. Building worlds, in code and on paper, is something I always come back to."
     cta_cv: "Read my CV"
     cta_contact: "Get in touch"
     portrait_alt: "Portrait of Andreas Östlin"
@@ -53,7 +61,7 @@ en:
     english_only: "This report is only available in English."
     back: "Talks and publications"
   cv:
-    role: "System developer"
+    role: "Tech Lead Operations"
     print: "Print or save as PDF"
     experience: "Experience"
     education: "Education"
@@ -76,8 +84,16 @@ sv:
   lang_switch: "Språk"
   home:
     intro:
-      - "Jag är fullstackutvecklare i Halmstad och arbetar främst med .NET, Node.js och moderna frontendramverk som Vue. Min specialitet är att få komplex teknik att kännas enkel, oavsett om det sker genom ren och lättunderhållen kod, genom att handleda nya utvecklare eller genom föredrag som avdramatiserar svåra ämnen."
-      - "Innan jag hamnade i techbranschen utbildade jag mig till kock och arbetade i restaurangkök. Samma blandning av kreativitet och disciplin präglar allt jag bygger i dag. När jag inte kodar skriver jag fantasy, springer långt för att rensa huvudet eller är ute i naturen med min fru, vår dotter och vår hund."
+      - "Min karriärresa började i restaurangköket. Där lärde jag mig att leda människor, prioritera under press och få ett team att arbeta tillsammans mot ett gemensamt mål. Efter sex år som kock, varav flera som souschef, bytte jag riktning och följde min nyfikenhet på teknik och problemlösning."
+      - "Idag har jag på många sätt kommit tillbaka till ledarskapet, fast i en helt annan miljö."
+      - "Som Tech Lead för Operations på Kvara ansvarar jag för det tekniska och operativa arbetet inom support, leverans och systemunderhåll. Min roll sträcker sig över allt från tekniska vägval och kunddialog till kompetensutveckling, resursplanering och långsiktig planering i nära samarbete med ledningsgruppen."
+    about_title: "Om mig"
+    about:
+      - "Jag fungerar som en teknisk länk mellan våra kunder och verksamheten. Tillsammans med kunder tar jag fram kravspecifikationer, planerar leveranser och leder teamets arbete från behov till färdig lösning. Ansvaret omfattar även våra fysiska produkter, från komponentval och leverantörskontakter till inköp, lagerhållning och leverans."
+      - "En central del av mitt arbete är att säkerställa att våra befintliga produkter fortsätter att fungera, utvecklas och vara förvaltningsbara över tid. Det innebär ansvar för underhåll, modernisering och automatisering av omkring 80 unika kodbaser, från klassisk ASP och Web Forms till moderna .NET-lösningar, GraphQL och mobilapplikationer i Flutter."
+      - "Jag trivs som bäst i mötet mellan människor, teknik och verksamhet. Att skapa struktur i komplexa miljöer, utveckla människor och ge teamet rätt förutsättningar att lyckas är något jag värdesätter högt. Jag tycker fortfarande om att skriva kod och delar gärna med mig av mina kunskaper genom att gästföreläsa och handleda studenter inom systemutveckling."
+      - "Med en utbildning inom datavetenskap och ingenjörskunskap från Högskolan i Halmstad och erfarenhet från såväl restaurangkök som processindustrin på Essity har jag fått med mig flera perspektiv på ledarskap, problemlösning och samarbete."
+      - "På fritiden leker jag gärna med min dotter, springer långt, vandrar i skogen med min hund och skriver fantasyhistorier. Att bygga världar, både i kod och på papper, är något jag alltid kommer tillbaka till."
     cta_cv: "Läs mitt CV"
     cta_contact: "Hör av dig"
     portrait_alt: "Porträtt av Andreas Östlin"
@@ -121,7 +137,7 @@ sv:
     english_only: "Rapporten finns bara på engelska."
     back: "Föredrag och publikationer"
   cv:
-    role: "Systemutvecklare"
+    role: "Tech Lead Operations"
     print: "Skriv ut eller spara som PDF"
     experience: "Erfarenhet"
     education: "Utbildning"

@@ -299,6 +299,9 @@ a.book-band__cover:hover img { transform: rotate(0deg); }
 .section__head h2, .section__title { font-size: clamp(1.5rem, 3vw, 2rem); font-weight: 800; }
 .section__title { margin-bottom: 1.25rem; }
 
+.about { columns: 2 22rem; column-gap: 3rem; padding-top: 1.5rem; border-top: 1px solid var(--line); color: var(--muted); }
+.about p { break-inside: avoid; margin-bottom: 1.1em; }
+
 .rows { border-bottom: 1px solid var(--line); }
 .row {
   display: grid; grid-template-columns: 11rem minmax(0, 1fr); gap: 0.5rem 2rem;

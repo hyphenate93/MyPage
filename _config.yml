@@ -1,6 +1,6 @@
 # Site settings. Most text lives in _data/ (one file per section, with en/sv for each string).
 title: "Andreas Östlin"
-description: "Full-stack developer and fantasy author in Halmstad, Sweden."
+description: "Tech lead and fantasy author in Halmstad, Sweden."
 url: "https://andreasostlin.com"
 baseurl: ""
 author:

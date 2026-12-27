@@ -40,6 +40,17 @@
   </div>
 </section>
 
+<section class="section wrap" aria-labelledby="about-title">
+  <header class="section__head">
+    <h2 id="about-title">{{ t.home.about_title }}</h2>
+  </header>
+  <div class="about">
+    {%- for p in t.home.about %}
+    <p>{{ p }}</p>
+    {%- endfor %}
+  </div>
+</section>
+
 <section class="section wrap" aria-labelledby="work-title">
   <header class="section__head">
     <h2 id="work-title">{{ t.home.work_title }}</h2>
