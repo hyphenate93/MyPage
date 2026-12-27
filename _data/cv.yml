@@ -1,0 +1,92 @@
+# CV content. Every text has an English (en) and a Swedish (sv) version.
+experience:
+  - years: "2021–"
+    ongoing: true
+    title: { en: "System Developer", sv: "Systemutvecklare" }
+    org: "Quicksearch"
+    place: "Halmstad"
+    summary:
+      en: "Full-stack developer working across multiple systems and technology stacks."
+      sv: "Fullstackutvecklare med ansvar över flera system och teknikstackar."
+    points:
+      - en: "Develop and maintain .NET MVC applications with C#, SQL Server, JavaScript and HTML/CSS."
+        sv: "Utvecklar och förvaltar .NET MVC-applikationer med C#, SQL Server, JavaScript och HTML/CSS."
+      - en: "Design scalable database architectures and RESTful APIs."
+        sv: "Designar skalbara databasarkitekturer och REST-API:er."
+      - en: "Contributed to modernising the codebase with Node.js, GraphQL and Vue with Vite."
+        sv: "Har bidragit till att modernisera kodbasen med Node.js, GraphQL och Vue med Vite."
+      - en: "Set up and maintain CI/CD pipelines in Azure DevOps."
+        sv: "Har satt upp och underhåller CI/CD-pipelines i Azure DevOps."
+      - en: "Onboard new developers and supervise interns."
+        sv: "Introducerar nya utvecklare och handleder praktikanter."
+      - en: "Lead internal Lunch & Learn sessions on topics like API design and bringing AI tools into everyday workflows."
+        sv: "Håller interna Lunch & Learn-pass om bland annat API-design och hur AI-verktyg kan användas i det dagliga arbetet."
+      - en: "Regular guest lecturer at Halmstad University, teaching REST APIs to third-year engineering students."
+        sv: "Återkommande gästföreläsare på Högskolan i Halmstad, där jag undervisar tredjeårsstudenter på ingenjörsprogrammet i REST-API:er."
+      - en: "Daily use of YouTrack for agile task and sprint management."
+        sv: "Använder YouTrack dagligen för agil ärende- och sprinthantering."
+  - years: "2020–2021"
+    title: { en: "Bachelor's Thesis / Consultant", sv: "Examensarbete / konsult" }
+    org: "Conmore"
+    points:
+      - en: "Built a prototype IoT system for monitoring pipeline pressure with Arduino, logging to a web dashboard."
+        sv: "Byggde en prototyp till ett IoT-system för tryckövervakning av rörledningar med Arduino, med loggning till en webbaserad dashboard."
+      - en: "Full-stack delivery, from hardware programming to front end."
+        sv: "Levererade hela kedjan, från hårdvarunära programmering till frontend."
+  - years: "2018"
+    title: { en: "Process Operator", sv: "Processoperatör" }
+    org: "Essity"
+    note: { en: "Summer", sv: "Sommar" }
+    points:
+      - en: "Operated production lines on a three-shift schedule, keeping process flows smooth and safety standards met."
+        sv: "Körde produktionslinjer i treskift och ansvarade för jämna processflöden och att säkerhetskraven följdes."
+  - years: "2016–2017"
+    title: { en: "Head Chef", sv: "Kökschef" }
+    org: "Restaurant Vesterhavet"
+    points:
+      - en: "Managed kitchen logistics, staff, ordering and catering events at large sports arenas."
+        sv: "Ansvarade för kökets logistik, personal och inköp samt catering vid evenemang på stora idrottsarenor."
+  - years: "2012–2016"
+    title: { en: "Sous Chef", sv: "Souschef" }
+    org: "Green Hotel"
+    points:
+      - en: "Second-in-command in the kitchen; handled staffing, orders and event preparation."
+        sv: "Kökets näst högst ansvarige, med ansvar för bemanning, beställningar och förberedelser inför evenemang."
+
+education:
+  - years: "2018–2021"
+    title:
+      en: "Bachelor of Science in Computer Science and Engineering"
+      sv: "Högskoleingenjör i datateknik"
+    org: { en: "Halmstad University", sv: "Högskolan i Halmstad" }
+    text:
+      en: "Courses in Java, C, C++, Assembler, SQL, embedded systems, data structures and web development."
+      sv: "Kurser i Java, C, C++, assembler, SQL, inbyggda system, datastrukturer och webbutveckling."
+  - years: "2018"
+    title: { en: "Technical Preparatory Semester", sv: "Teknisk bastermin" }
+    org: { en: "Halmstad University", sv: "Högskolan i Halmstad" }
+  - years: "2009–2012"
+    title: { en: "The Hotel & Restaurant Programme", sv: "Hotell- och restaurangprogrammet" }
+    org: { en: "Torsbergsgymnasiet", sv: "Torsbergsgymnasiet" }
+
+skills:
+  - label: { en: "Languages", sv: "Språk" }
+    items: ["C#", "JavaScript", "Java", "SQL", "HTML/CSS"]
+  - label: { en: "Frameworks and platforms", sv: "Ramverk och plattformar" }
+    items: [".NET MVC", "ASP.NET", "Entity Framework", "Node.js", "GraphQL", "Vue / Vite"]
+  - label: { en: "DevOps and tools", sv: "DevOps och verktyg" }
+    items: ["Azure DevOps", "CI/CD pipelines", "Git", "Visual Studio", "YouTrack"]
+  - label: { en: "Ways of working", sv: "Arbetssätt" }
+    items:
+      - { en: "RESTful API design", sv: "Design av REST-API:er" }
+      - { en: "Agile methodologies", sv: "Agila metoder" }
+      - { en: "Team onboarding", sv: "Introduktion av nya kollegor" }
+      - { en: "Public speaking", sv: "Föredrag och presentationer" }
+
+more:
+  - en: "Passionate about technology and continuous learning."
+    sv: "Brinner för teknik och för att hela tiden lära mig nytt."
+  - en: "Enjoy strength training and long-distance running."
+    sv: "Tycker om styrketräning och långdistanslöpning."
+  - en: "Strong communication and mentorship skills, in the workplace and in academic settings."
+    sv: "God kommunikatör och handledare, både på arbetsplatsen och i akademiska sammanhang."

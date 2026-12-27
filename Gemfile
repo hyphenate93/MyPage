@@ -1,14 +1,6 @@
-source 'https://rubygems.org'
+source "https://rubygems.org"
 
-group :jekyll_plugins do
-  gem 'jekyll'
-  gem 'jekyll-feed'
-  gem 'jekyll-sitemap'
-  gem 'jekyll-redirect-from'
-  gem 'jemoji'
-  gem 'webrick', '~> 1.8'
-end
-
-gem 'github-pages'
-
-gem "tzinfo-data", "~> 1.2025"
+# Same Jekyll version and plugins that GitHub Pages uses to build the site.
+gem "github-pages", group: :jekyll_plugins
+gem "webrick"
+gem "tzinfo-data", platforms: %i[windows jruby]

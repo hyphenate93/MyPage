@@ -1,0 +1,98 @@
+{%- include setup.html -%}
+{%- assign profile = site.data.profile -%}
+<section class="hero wrap">
+  <div class="hero__text">
+    <p class="eyebrow">{{ profile.location[lang] }}</p>
+    <h1 class="hero__name">Andreas Östlin</h1>
+    <p class="hero__roles">{{ profile.roles[lang] }}</p>
+    {%- for p in t.home.intro %}
+    <p class="hero__intro">{{ p }}</p>
+    {%- endfor %}
+    <div class="actions">
+      <a class="btn btn--primary" href="{{ prefix }}/cv/">{{ t.home.cta_cv }}{% include icon.html name="arrow" %}</a>
+      <a class="btn btn--ghost" href="mailto:{{ profile.email }}">{% include icon.html name="mail" %}{{ t.home.cta_contact }}</a>
+    </div>
+  </div>
+  <figure class="hero__portrait">
+    <picture>
+      <source srcset="/images/andreas-ostlin.webp" type="image/webp">
+      <img src="/images/andreas-ostlin.jpg" alt="{{ t.home.portrait_alt }}" width="800" height="800" fetchpriority="high">
+    </picture>
+  </figure>
+</section>
+
+{%- assign book = site.data.books | where: "featured", true | first %}
+<section class="book-band" aria-labelledby="book-title">
+  <div class="wrap book-band__inner">
+    <a class="book-band__cover" href="{{ prefix }}/books/" tabindex="-1" aria-hidden="true">
+      <img src="{{ book.cover }}" srcset="{{ book.cover }} 480w, {{ book.cover_large }} 960w" sizes="(min-width: 800px) 300px, 60vw" alt="" width="480" height="713" loading="lazy">
+    </a>
+    <div class="book-band__text">
+      <p class="eyebrow eyebrow--ember">{{ t.home.book_label }} · {{ book.kind[lang] }}</p>
+      <h2 id="book-title" class="book-title">{{ book.title }}</h2>
+      <p class="book-tagline">{{ book.tagline[lang] }}</p>
+      {%- for p in book.blurb[lang] %}
+      <p>{{ p }}</p>
+      {%- endfor %}
+      {% include book-links.html book=book %}
+      <a class="more more--light" href="{{ prefix }}/books/">{{ t.home.book_more }}{% include icon.html name="arrow" %}</a>
+    </div>
+  </div>
+</section>
+
+<section class="section wrap" aria-labelledby="work-title">
+  <header class="section__head">
+    <h2 id="work-title">{{ t.home.work_title }}</h2>
+    <a class="more" href="{{ prefix }}/portfolio/">{{ t.home.work_all }}{% include icon.html name="arrow" %}</a>
+  </header>
+  <ul class="rows">
+    {%- assign featured = site.data.projects | where: "featured", true %}
+    {%- for project in featured %}
+    <li class="row">
+      <p class="row__meta">{{ project.kind[lang] }}</p>
+      <div class="row__body">
+        <h3><a href="{{ prefix }}/portfolio/#{{ project.id }}">{{ project.title[lang] }}</a></h3>
+        <p>{{ project.summary[lang] }}</p>
+        <ul class="tags">{% for tag in project.tags limit: 5 %}<li>{{ tag }}</li>{% endfor %}</ul>
+      </div>
+    </li>
+    {%- endfor %}
+  </ul>
+</section>
+
+<section class="section wrap" aria-labelledby="blog-title">
+  <header class="section__head">
+    <h2 id="blog-title">{{ t.home.blog_title }}</h2>
+    <a class="more" href="{{ prefix }}/blog/">{{ t.home.blog_all }}{% include icon.html name="arrow" %}</a>
+  </header>
+  <ul class="rows">
+    {%- assign posts = site.posts | where: "lang", lang %}
+    {%- for post in posts limit: 3 %}
+    <li class="row">
+      <p class="row__meta"><time datetime="{{ post.date | date_to_xmlschema }}">{% include date.html date=post.date %}</time></p>
+      <div class="row__body">
+        <h3><a href="{{ post.url }}">{{ post.title }}</a></h3>
+        <p>{{ post.summary }}</p>
+      </div>
+    </li>
+    {%- endfor %}
+  </ul>
+</section>
+
+<section class="section wrap" aria-labelledby="talks-title">
+  <header class="section__head">
+    <h2 id="talks-title">{{ t.home.talks_title }}</h2>
+    <a class="more" href="{{ prefix }}/talks/">{{ t.home.talks_all }}{% include icon.html name="arrow" %}</a>
+  </header>
+  <ul class="rows">
+    {%- for talk in site.data.talks %}
+    <li class="row">
+      <p class="row__meta">{{ talk.kind[lang] }}<br>{{ talk.date | date: "%Y" }}</p>
+      <div class="row__body">
+        <h3><a href="{{ prefix }}/talks/#{{ talk.id }}">{{ talk.title[lang] }}</a></h3>
+        <p>{{ talk.summary[lang] }}</p>
+      </div>
+    </li>
+    {%- endfor %}
+  </ul>
+</section>

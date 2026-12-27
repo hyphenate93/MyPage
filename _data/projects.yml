@@ -1,0 +1,101 @@
+# Projects, in the order they are shown. "featured: true" puts a project on the start page.
+- id: quicksearch
+  featured: true
+  kind: { en: "Work", sv: "Arbete" }
+  period: "2021–"
+  title: { en: "Quicksearch, system developer", sv: "Quicksearch, systemutvecklare" }
+  summary:
+    en: "Managing and maintaining six enterprise codebases across .NET, AngularJS and Node.js with Vue and Vite."
+    sv: "Förvaltar och vidareutvecklar sex stora kodbaser i .NET, AngularJS och Node.js med Vue och Vite."
+  body:
+    en: "As a system developer at Quicksearch – Feedback Solutions I am responsible for six large-scale systems: legacy .NET Framework apps with Razor views, AngularJS-based report builders, and modern Node.js, GraphQL and Vue/Vite applications."
+    sv: "Som systemutvecklare på Quicksearch – Feedback Solutions ansvarar jag för sex storskaliga system: äldre .NET Framework-applikationer med Razor-vyer, rapportbyggare i AngularJS och moderna applikationer i Node.js, GraphQL och Vue/Vite."
+  points:
+    - en: "Leading development and onboarding for new developers and interns"
+      sv: "Leder utveckling och introduktion av nya utvecklare och praktikanter"
+    - en: "Managing Azure DevOps pipelines"
+      sv: "Ansvarar för pipelines i Azure DevOps"
+    - en: "Hosting lunch-and-learn sessions on API design, DevOps and AI tooling"
+      sv: "Håller lunch-and-learn-pass om API-design, DevOps och AI-verktyg"
+    - en: "Coordinating long-running background services and data pipelines"
+      sv: "Samordnar långkörande bakgrundstjänster och dataflöden"
+  note:
+    en: "Code from this work can't be shared publicly."
+    sv: "Kod från det här arbetet kan inte delas offentligt."
+  tags: [".NET", "AngularJS", "Node.js", "GraphQL", "Vue", "Azure DevOps"]
+
+- id: dine
+  featured: true
+  kind: { en: "Hobby project", sv: "Hobbyprojekt" }
+  period: { en: "Ongoing", sv: "Pågående" }
+  title: { en: "Dine, meal planner and recipe app", sv: "Dine, måltidsplanerare och receptapp" }
+  image: /images/dine.webp
+  image_alt: { en: "Dine logo", sv: "Dines logotyp" }
+  summary:
+    en: "A Blazor app for managing recipes and planning the week's meals. Where my love of cooking meets full-stack development."
+    sv: "En Blazor-app för att hantera recept och planera veckans måltider. Här möts min kärlek till matlagning och fullstackutveckling."
+  body:
+    en: "Dine is a modern recipe manager and meal planner built with .NET 8 and server-side Blazor. You add your own recipes, browse a randomised feed of suggestions and generate a weekly meal plan from what you have stored. The app works today and is in active development."
+    sv: "Dine är en modern recepthanterare och måltidsplanerare byggd med .NET 8 och Blazor Server. Du lägger in egna recept, bläddrar i ett slumpat flöde av förslag och skapar en veckomeny utifrån det du har sparat. Appen fungerar i dag och utvecklas aktivt."
+  points:
+    - en: "Recipe management: add, edit and browse recipes with ingredients and instructions"
+      sv: "Recepthantering: lägg till, redigera och bläddra bland recept med ingredienser och instruktioner"
+    - en: "Weekly meal planner that builds a full menu from your recipe pool"
+      sv: "Veckoplanerare som bygger en hel meny utifrån dina recept"
+    - en: "Infinite-scroll feed of random recipes from your database"
+      sv: "Oändligt flöde med slumpade recept ur din databas"
+    - en: "User accounts with ASP.NET Core Identity for private recipe collections"
+      sv: "Användarkonton med ASP.NET Core Identity för privata receptsamlingar"
+    - en: "Optional images for every recipe"
+      sv: "Valfria bilder till varje recept"
+  roadmap:
+    - { en: "Favourites and sharing", sv: "Favoriter och delning" }
+    - { en: "Grocery list generation", sv: "Automatiska inköpslistor" }
+    - { en: "Category filters and tagging", sv: "Kategorifilter och taggar" }
+    - { en: "Better responsive layout on mobile", sv: "Bättre responsiv layout i mobilen" }
+  tags: [".NET 8", "Blazor Server", "Entity Framework Core", "SQL Server", "ASP.NET Core Identity"]
+  links:
+    - label: { en: "View on GitHub", sv: "Visa på GitHub" }
+      url: "https://github.com/hyphenate93/Dine"
+
+- id: websites
+  featured: true
+  kind: { en: "Web", sv: "Webb" }
+  title: { en: "Self-hosted websites", sv: "Egna webbplatser" }
+  summary:
+    en: "Live websites designed, built and hosted for real needs: a barber shop, a wedding and this site."
+    sv: "Skarpa webbplatser som jag har designat, byggt och driftsatt för verkliga behov: en barberare, ett bröllop och den här sajten."
+  body:
+    en: "Three sites built with static site generators, vanilla JavaScript and GitHub Pages. Together they show how I work across design, hosting and client needs, balancing simplicity with functionality."
+    sv: "Tre sajter byggda med statiska sajtgeneratorer, ren JavaScript och GitHub Pages. Tillsammans visar de hur jag arbetar med design, drift och kundens behov, med balans mellan enkelhet och funktion."
+  sites:
+    - name: "The Barber House Halmstad"
+      url: "https://thebarberhousehalmstad.se/"
+      text:
+        en: "Built for a local barber to boost visibility and give customers direct access to booking. SEO-optimised, lightweight and mobile-friendly."
+        sv: "Byggd åt en lokal barberare för att synas bättre och ge kunderna en direkt väg till bokningen. Sökmotoroptimerad, lätt och mobilanpassad."
+    - name: { en: "Sörbu Östlin wedding site", sv: "Bröllopssajten Sörbu Östlin" }
+      url: "https://sorbuostlin.com/"
+      text:
+        en: "A fully serverless wedding website that mimics backend logic. Handles RSVPs, dietary restrictions and speech sign-ups with GitHub Pages, JavaScript and Google Forms."
+        sv: "En helt serverlös bröllopssajt som efterliknar backendlogik. Hanterar OSA, specialkost och anmälan av tal med GitHub Pages, JavaScript och Google Forms."
+    - name: { en: "This website", sv: "Den här webbplatsen" }
+      url: "https://andreasostlin.com/"
+      text:
+        en: "A hand-built Jekyll site in English and Swedish, with the blog written in Markdown and everything hosted on GitHub Pages."
+        sv: "En handbyggd Jekyll-sajt på svenska och engelska, med bloggen skriven i Markdown och allt hostat på GitHub Pages."
+  tags: ["Jekyll", "JavaScript", "GitHub Pages", "SEO"]
+
+- id: pcb
+  kind: { en: "University project", sv: "Högskoleprojekt" }
+  title: { en: "PCB Simulator", sv: "PCB-simulator" }
+  summary:
+    en: "A desktop Java application that simulates connections on a virtual breadboard."
+    sv: "En skrivbordsapplikation i Java som simulerar kopplingar på ett virtuellt kopplingsdäck."
+  body:
+    en: "Users can add components, wire up circuits and validate connection paths for basic logic. Built during university to reinforce low-level hardware knowledge and practise basic circuit design."
+    sv: "Användaren kan lägga till komponenter, dra ledningar och kontrollera kopplingsvägar för grundläggande logik. Byggd under studietiden för att fördjupa kunskaperna i hårdvarunära teknik och öva på enkel kretsdesign."
+  tags: ["Java"]
+  links:
+    - label: { en: "View on GitHub", sv: "Visa på GitHub" }
+      url: "https://github.com/hyphenate93/PCB-project"

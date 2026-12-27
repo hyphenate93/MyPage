@@ -1,0 +1,33 @@
+# Books. The first one with "featured: true" is shown on the start page.
+- id: dying-roses
+  featured: true
+  title: "Dying Roses"
+  kind: { en: "Fantasy novel", sv: "Fantasyroman" }
+  tagline: { en: "Betrayal. War. Magic…", sv: "Svek. Krig. Magi…" }
+  blurb:
+    en:
+      - "Young King Ghalen has fought a losing war for years, his kingdom of Erahnia crumbling under a new enemy that commands death magic."
+      - "Everything changes when one of their puppets is captured. She has no memories, but she has a face he's never seen, unmatched magic, and still lives. Is she a weapon sent by the enemy, a figure from prophecy, or a chance to turn the tide?"
+      - "Ghalen sees an opportunity. But unraveling her past could awaken something far worse."
+    sv:
+      - "Den unge kung Ghalen har i åratal utkämpat ett krig han håller på att förlora. Hans kungarike Erahnia faller sönder under en ny fiende som behärskar dödsmagi."
+      - "Allt förändras när en av fiendens marionetter tillfångatas. Hon saknar minnen, men hon har ett ansikte han aldrig har sett, en magi utan motstycke, och hon lever fortfarande. Är hon ett vapen utsänt av fienden, en gestalt ur profetian eller en chans att vända kriget?"
+      - "Ghalen ser en möjlighet. Men att nysta i hennes förflutna kan väcka något långt värre."
+  cover: /images/dying-roses-480.webp
+  cover_large: /images/dying-roses-960.webp
+  preview: /files/dying-roses-preview.pdf
+  links:
+    - label: { en: "Buy on Amazon", sv: "Köp på Amazon" }
+      icon: cart
+      url: "https://mybook.to/dying-roses"
+    - label: { en: "Listen free on YouTube", sv: "Lyssna gratis på YouTube" }
+      icon: play
+      url: "https://www.youtube.com/playlist?list=PLdiNbe3V7rH80eKMYQ_onizencyQCw6V2"
+    - label: { en: "Listen on Spotify", sv: "Lyssna på Spotify" }
+      icon: headphones
+      url: "https://open.spotify.com/show/1LpnLfAJOyCRAh6wuwbVmL?si=d1b4320e50e54ff7"
+  facts:
+    edition: { en: "First edition, 2025", sv: "Första utgåvan, 2025" }
+    language: { en: "English", sv: "Engelska" }
+    isbn: "978-91-531-4073-3"
+    cover_design: "Jack Hillside"

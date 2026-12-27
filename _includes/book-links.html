@@ -1,0 +1,5 @@
+<ul class="book-links">
+  {%- for link in include.book.links %}
+  <li><a class="btn {% if forloop.first %}btn--ember{% else %}btn--ghost-light{% endif %}" href="{{ link.url }}" target="_blank" rel="noopener">{% include icon.html name=link.icon %}{{ link.label[page.lang] }}</a></li>
+  {%- endfor %}
+</ul>

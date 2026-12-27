@@ -1,0 +1,2 @@
+{%- comment -%}Prints a value that is either plain text or an {en, sv} pair.{%- endcomment -%}
+{%- if include.v.en -%}{{ include.v[page.lang] }}{%- else -%}{{ include.v }}{%- endif -%}

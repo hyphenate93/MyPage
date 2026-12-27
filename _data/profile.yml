@@ -1,0 +1,20 @@
+# Contact details and profile links. Leave a value empty to hide it everywhere.
+name: "Andreas Östlin"
+email: "andreas_ostlin@hotmail.com"
+phone: ""            # e.g. "+46 70 000 00 00". Shown on the CV when filled in.
+location:
+  en: "Halmstad, Sweden"
+  sv: "Halmstad, Sverige"
+roles:
+  en: "Father. Husband. Developer. Chef. Writer."
+  sv: "Pappa. Make. Utvecklare. Kock. Författare."
+links:
+  - name: GitHub
+    icon: github
+    url: "https://github.com/Hyphenate93"
+  - name: LinkedIn
+    icon: linkedin
+    url: "https://www.linkedin.com/in/andreas-östlin-08a363158"
+  - name: Goodreads
+    icon: goodreads
+    url: "https://www.goodreads.com/user/show/174409133-andreas-stlin"

@@ -1,0 +1,42 @@
+{%- include setup.html -%}
+{% include page-head.html lead=t.talks.lead %}
+<section class="wrap section section--tight" aria-labelledby="talks-h">
+  <h2 id="talks-h" class="section__title">{{ t.talks.talks }}</h2>
+  <ul class="rows">
+    {%- for talk in site.data.talks %}
+    <li class="row" id="{{ talk.id }}">
+      <p class="row__meta">{{ talk.kind[lang] }}<br><time datetime="{{ talk.date | date: '%Y-%m-%d' }}">{% include date.html date=talk.date %}</time></p>
+      <div class="row__body">
+        <h3>{{ talk.title[lang] }}</h3>
+        <p class="row__venue">{{ talk.venue[lang] }}</p>
+        {%- for p in talk.body[lang] %}
+        <p>{{ p }}</p>
+        {%- endfor %}
+      </div>
+    </li>
+    {%- endfor %}
+  </ul>
+</section>
+<section class="wrap section section--tight" id="publications" aria-labelledby="pubs-h">
+  <h2 id="pubs-h" class="section__title">{{ t.talks.publications }}</h2>
+  <ul class="rows">
+    {%- for pub in site.data.publications %}
+    <li class="row" id="{{ pub.id }}">
+      <p class="row__meta">{{ pub.kind[lang] }}<br>{{ pub.year }}</p>
+      <div class="row__body">
+        <h3 lang="en">{{ pub.title }}</h3>
+        <p class="row__venue">{% if pub.authors %}{{ pub.authors }} · {% endif %}{{ pub.venue[lang] }}</p>
+        {%- for p in pub.body[lang] %}
+        <p>{{ p }}</p>
+        {%- endfor %}
+        {%- if pub.citation %}<p class="citation" lang="en">{{ pub.citation }}</p>{% endif %}
+        <p class="row__links">
+          {%- if pub.pdf %}<a class="more" href="{{ pub.pdf }}" target="_blank" rel="noopener">{{ t.talks.read_thesis }}{% include icon.html name="external" %}</a>{% endif %}
+          {%- if pub.diva %}<a class="more" href="{{ pub.diva }}" target="_blank" rel="noopener">{{ t.talks.diva }}{% include icon.html name="external" %}</a>{% endif %}
+          {%- if pub.page %}<a class="more" href="{{ prefix }}{{ pub.page }}">{{ t.talks.read_report }}{% include icon.html name="arrow" %}</a>{% endif %}
+        </p>
+      </div>
+    </li>
+    {%- endfor %}
+  </ul>
+</section>

@@ -1,0 +1,33 @@
+{%- include setup.html -%}
+{% include page-head.html lead=t.books.lead %}
+{%- for book in site.data.books %}
+<section class="book-band book-band--page" id="{{ book.id }}" aria-labelledby="book-{{ book.id }}">
+  <div class="wrap book-band__inner">
+    <div class="book-band__cover">
+      <img src="{{ book.cover }}" srcset="{{ book.cover }} 480w, {{ book.cover_large }} 960w" sizes="(min-width: 800px) 340px, 60vw" alt="{{ t.books.cover_alt }}" width="480" height="713">
+    </div>
+    <div class="book-band__text">
+      <p class="eyebrow eyebrow--ember">{{ book.kind[lang] }}</p>
+      <h2 id="book-{{ book.id }}" class="book-title">{{ book.title }}</h2>
+      <p class="book-tagline">{{ book.tagline[lang] }}</p>
+      {%- for p in book.blurb[lang] %}
+      <p>{{ p }}</p>
+      {%- endfor %}
+      {% include book-links.html book=book %}
+      {%- if book.preview %}
+      <a class="more more--light" href="{{ book.preview }}">{% include icon.html name="book" %}{{ t.books.preview }}</a>
+      {%- endif %}
+    </div>
+  </div>
+</section>
+<section class="wrap section section--tight">
+  <h2 class="label">{{ t.books.details }}</h2>
+  <dl class="facts">
+    <div><dt>{{ t.books.genre }}</dt><dd>{{ book.kind[lang] }}</dd></div>
+    <div><dt>{{ t.books.edition }}</dt><dd>{{ book.facts.edition[lang] }}</dd></div>
+    <div><dt>{{ t.books.language }}</dt><dd>{{ book.facts.language[lang] }}</dd></div>
+    <div><dt>{{ t.books.isbn }}</dt><dd>{{ book.facts.isbn }}</dd></div>
+    <div><dt>{{ t.books.cover_design }}</dt><dd>{{ book.facts.cover_design }}</dd></div>
+  </dl>
+</section>
+{%- endfor %}
