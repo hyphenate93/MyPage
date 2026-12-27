@@ -26,6 +26,32 @@
     sv: "Kod från det här arbetet kan inte delas offentligt."
   tags: [".NET", "Classic ASP", "Web Forms", "GraphQL", "Flutter"]
 
+- id: shop-chop
+  featured: true
+  kind: { en: "App", sv: "App" }
+  period: { en: "In daily use", sv: "Används dagligen" }
+  title: { en: "Shop&Chop, shared shopping lists and meal planning", sv: "Shop&Chop, delade inköpslistor och måltidsplanering" }
+  image: /images/shop-chop.webp
+  image_alt: { en: "Shop&Chop logo", sv: "Shop&Chops logotyp" }
+  summary:
+    en: "A live-updating shopping list app for households, with a meal planner you can share. Around 30 active users, my wife and me included."
+    sv: "En inköpslisteapp för hushåll som uppdateras i realtid, med en måltidsplanerare som går att dela. Omkring 30 aktiva användare, däribland jag och min fru."
+  body:
+    en: "Shop&Chop gives a household one shared space for shopping and meals. Everyone sees changes the moment they happen, and you can keep as many lists as you need: we have one for groceries and one for packing before trips. It installs on the phone like a regular app and is available in English and Swedish."
+    sv: "Shop&Chop ger hushållet en gemensam plats för inköp och måltider. Alla ser ändringar i samma stund som de görs, och du kan ha så många listor du behöver: vi har en för matinköp och en för packning inför resor. Appen installeras på mobilen som en vanlig app och finns på svenska och engelska."
+  points:
+    - en: "Multiple shopping lists that update live for everyone in the household"
+      sv: "Flera inköpslistor som uppdateras i realtid för alla i hushållet"
+    - en: "Favourites and item suggestions for faster list building"
+      sv: "Favoriter och varuförslag som gör det snabbare att fylla listan"
+    - en: "Weekly meal planner, with weeks that can be shared and imported by others"
+      sv: "Veckoplanering av måltider, där en vecka kan delas och importeras av andra"
+    - en: "Invite links for joining a shared space, with no account or password needed"
+      sv: "Inbjudningslänkar för att gå med i ett delat utrymme, utan konto eller lösenord"
+    - en: "Installable progressive web app"
+      sv: "Installerbar progressiv webbapp (PWA)"
+  tags: ["React", "Vite", "Firebase Realtime Database", "PWA", "Firebase Hosting"]
+
 - id: dine
   featured: true
   kind: { en: "Hobby project", sv: "Hobbyprojekt" }
