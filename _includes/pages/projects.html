@@ -38,7 +38,7 @@
       <h3 class="label">{{ t.projects.stack }}</h3>
       <ul class="tags">{% for tag in project.tags %}<li>{{ tag }}</li>{% endfor %}</ul>
       {%- for link in project.links %}
-      <a class="btn btn--ghost" href="{{ link.url }}" target="_blank" rel="noopener">{% include icon.html name="github" %}{{ link.label[lang] }}</a>
+      <a class="btn btn--ghost" href="{{ link.url }}" target="_blank" rel="noopener">{% assign link_icon = link.icon | default: "github" %}{% include icon.html name=link_icon %}{{ link.label[lang] }}</a>
       {%- endfor %}
     </div>
   </article>

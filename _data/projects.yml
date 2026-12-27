@@ -51,6 +51,10 @@
     - en: "Installable progressive web app"
       sv: "Installerbar progressiv webbapp (PWA)"
   tags: ["React", "Vite", "Firebase Realtime Database", "PWA", "Firebase Hosting"]
+  links:
+    - label: { en: "Try the app", sv: "Testa appen" }
+      icon: external
+      url: "https://andreasfirebase-c6eba.web.app/"
 
 - id: dine
   featured: true
